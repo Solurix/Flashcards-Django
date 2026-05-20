@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+.next/
+.turbo/
+dist/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local DB
+*.sqlite3
+*.db
+
+# Build / deploy
+.terraform/
+*.tfstate
+*.tfstate.backup
